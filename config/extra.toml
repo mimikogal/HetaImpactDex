@@ -1,0 +1,25 @@
+[[ballsdex.packages]]
+location = "git+https://github.com/flaree/ballsdex-collector@v0.0.4"
+path = "collector"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/MapsDex-Team/BallsDex-Rarity-Pack@0.0.5"
+path = "rarity"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/MapsDex-Team/BallsDex-Leaderboard-Pack@0.0.1"
+path = "leaderboard"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/dormieriancitizen/bd-fontchanger.git"
+path = "bd_fontchanger"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Ray-Hsueh/BallsDex-Broadcast-Pack.git"
+path = "broadcast"
+enabled = true
+editable = false
