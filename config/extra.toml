@@ -23,3 +23,8 @@ location = "git+https://github.com/Ray-Hsueh/BallsDex-Broadcast-Pack.git"
 path = "broadcast"
 enabled = true
 editable = false
+
+[[ballsdex.packages]]
+location = "git+https://github.com/hiboman/BallsDex-CardStudio-Pack@0.0.2"
+path = "cardstudio"
+enabled = true
